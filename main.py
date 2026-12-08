@@ -7,6 +7,14 @@ Stdlib only, no network, no input files, fully deterministic.
 
 import os
 
+# Why this sentence works: it names an ordinary day (coffee, errands),
+# then hands the stranger a small surprise already on its way, and ends
+# by letting them own the smile -- "like you knew it was coming" turns
+# a wish into a memory they get to keep. The em dash is the pivot: the
+# first half sets the scene, the second half delivers the warmth.
+# Validation below enforces the bounty rules: exactly one sentence,
+# 1-280 characters, no links, so the entry file is always compliant.
+
 SENTENCE = (
     "Somewhere between your first coffee and your last errand today, "
     "I hope something small and wonderful finds you first \u2014 and when "
